@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets & trained models
+datasets/
+face_model.yml
+
+# Videos
+*.mp4
+
+# YOLO weights
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
